@@ -7315,23 +7315,39 @@
         "playlist_title": "2020年",
         "videos": [
             {
-                "id": "KxTwrwvC4dw",
+                "id": "bNk_FOemrMY",
                 "title": "あわてんぼうのマツダクロース  /【2020/12/24】",
                 "upload_date": "20201224",
-                "description": "https://www.nicovideo.jp/watch/sm38010165\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/12/24 16:37\n投稿者：サバ缶",
+                "description": "https://www.nicovideo.jp/watch/sm38010165\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/12/24 16:37\n投稿者：サバ缶 / (ID:34122254)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm38010165",
                 "nico_id": "sm38010165",
                 "creator": [
                     "サバ缶"
                 ],
                 "is_archive": true,
-                "added_at": 1777613986.356988,
+                "added_at": 1798617021.1363573,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "KxTwrwvC4dw",
                 "archive_nico_id": "",
                 "yt_id": "dYno2wWFrIY",
                 "tvple_id": ""
+            },
+            {
+                "id": "-FBOOP54ImM",
+                "title": "夜神月がAmong Usをプレイするようです  /【2020/11/10】",
+                "upload_date": "20201110",
+                "description": "https://www.nicovideo.jp/watch/sm37799733\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/11/10 20:53\n投稿者：まことすけるとん / (ID:89616512)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm37799733",
+                "nico_id": "sm37799733",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "まことすけるとん"
+                ],
+                "is_archive": true,
+                "added_at": 1798616936.1890857
             },
             {
                 "id": "1SVvkFsHhPc",
@@ -7353,33 +7369,97 @@
                 "is_yt_viewable": true
             },
             {
-                "id": "vQt4IX82Azg",
+                "id": "VmHGioymC2A",
+                "title": "だめだね （夜神月）/【2020/10/25】",
+                "upload_date": "20201025",
+                "description": "https://www.nicovideo.jp/watch/sm37722884\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/10/25 19:40\n投稿者：ゲスト / (ID:92354337)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm37722884",
+                "nico_id": "sm37722884",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "ゲスト"
+                ],
+                "is_archive": true,
+                "added_at": 1798617016.902392
+            },
+            {
+                "id": "GPnEpDUaxb8",
+                "title": "シューティングラブ  /【2020/10/25】",
+                "upload_date": "20201025",
+                "description": "https://www.nicovideo.jp/watch/sm37723051\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/10/25 20:06\n投稿者：ゲスト / (ID:92354337)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm37723051",
+                "nico_id": "sm37723051",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "ゲスト"
+                ],
+                "is_archive": true,
+                "added_at": 1798616967.572953
+            },
+            {
+                "id": "Jgkiu5qCcgw",
+                "title": "夜神ライトの「ECHO」/【2020/10/22】",
+                "upload_date": "20201022",
+                "description": "https://www.nicovideo.jp/watch/sm37706066\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/10/22 17:00\n投稿者：LuX2 / (ID:47142230)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm37706066",
+                "nico_id": "sm37706066",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "LuX2"
+                ],
+                "is_archive": true,
+                "added_at": 1798616920.2591116
+            },
+            {
+                "id": "1s_IXXPP6KM",
+                "title": "夜神月 - Realize【Re:キラから始まる新世界生活OP】/【2020/10/20】",
+                "upload_date": "20201020",
+                "description": "https://www.nicovideo.jp/watch/sm37698913\n状態：投稿者による自主削除、または非公開\n投稿日時：2020/10/20 22:17\n投稿者：ゲスト / (ID:92354337)\n-\n出典：本家動画より保存 _ ( DL - 2026/12/29 )\nhttps://www.youtube.com/watch?v=alFSyrjH5as",
+                "original_link": "https://www.nicovideo.jp/watch/sm37698913",
+                "nico_id": "sm37698913",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ゲスト"
+                ],
+                "is_archive": true,
+                "added_at": 1798616943.3254056
+            },
+            {
+                "id": "G180t1zNIZc",
                 "title": "ご注文はノートですか？　BLOOM  /【2020/10/11】",
                 "upload_date": "20201011",
-                "description": "https://www.nicovideo.jp/watch/sm37653211\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/10/11 10:39\n投稿者：賦笠",
+                "description": "https://www.nicovideo.jp/watch/sm37653211\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/10/11 10:39\n投稿者：賦笠 / (ID:33345121)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37653211",
                 "nico_id": "sm37653211",
                 "creator": [
                     "賦笠"
                 ],
                 "is_archive": true,
-                "added_at": 1777279628.2687132,
+                "added_at": 1798616955.7533796,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "4j92qsCtjrE",
+                "id": "G-BMN6FF8Do",
                 "title": "中々認めないライト  /【2020/09/19】",
                 "upload_date": "20200919",
-                "description": "https://www.nicovideo.jp/watch/sm37545071\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/09/19 20:09\n投稿者：いちごケーキ",
+                "description": "https://www.nicovideo.jp/watch/sm37545071\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/09/19 20:09\n投稿者：いちごケーキ / (ID:115800746)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37545071",
                 "nico_id": "sm37545071",
                 "creator": [
                     "いちごケーキ"
                 ],
                 "is_archive": true,
-                "added_at": 1777595745.8457322,
+                "added_at": 1798617027.2806942,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "4j92qsCtjrE",
@@ -7388,49 +7468,49 @@
                 "tvple_id": ""
             },
             {
-                "id": "v61PE0is8x8",
+                "id": "SK4oJILAql0",
                 "title": "あた神ち  /【2020/08/21】",
                 "upload_date": "20200821",
-                "description": "https://www.nicovideo.jp/watch/sm37392417\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/08/21 15:02\n投稿者：ミツナリ",
+                "description": "https://www.nicovideo.jp/watch/sm37392417\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/08/21 15:02\n投稿者：シン世界 / (ID:31245510)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37392417",
                 "nico_id": "sm37392417",
                 "creator": [
                     "ミツナリ"
                 ],
                 "is_archive": true,
-                "added_at": 1777613896.3831558,
+                "added_at": 1798617013.211302,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "USZyjRhUquw",
+                "id": "I2wHpswsQsA",
                 "title": "YATTA！【バカヤロイド】/【2020/08/19】",
                 "upload_date": "20200819",
-                "description": "https://www.nicovideo.jp/watch/sm37383021\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/08/19 17:09\n投稿者：かるた",
+                "description": "https://www.nicovideo.jp/watch/sm37383021\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/08/19 17:09\n投稿者：かるた / (ID:49953992)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37383021",
                 "nico_id": "sm37383021",
                 "creator": [
                     "かるた"
                 ],
                 "is_archive": true,
-                "added_at": 1777614624.9227958,
+                "added_at": 1798616947.556394,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "3rI8gG3W5Ro",
+                "id": "TYsfFVtMntE",
                 "title": "ヒバナナ/夜神月【バカヤロイド】/【2020/08/08】",
                 "upload_date": "20200808",
-                "description": "https://www.nicovideo.jp/watch/sm37317407\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/08/08 09:47\n投稿者：たっぴ",
+                "description": "https://www.nicovideo.jp/watch/sm37317407\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/08/08 09:47\n投稿者：たっぴ / (ID:84595913)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37317407",
                 "nico_id": "sm37317407",
                 "creator": [
                     "たっぴ"
                 ],
                 "is_archive": true,
-                "added_at": 1777610474.168884,
+                "added_at": 1798616985.142813,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "3rI8gG3W5Ro",
@@ -7439,68 +7519,84 @@
                 "tvple_id": ""
             },
             {
-                "id": "sda6ANjEh1A",
+                "id": "pC_Ax9wlkFA",
                 "title": "心臓病厨デスノボーグ  /【2020/08/03】",
                 "upload_date": "20200803",
-                "description": "https://www.nicovideo.jp/watch/sm37288517\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/08/03 00:00\n投稿者：♪くらっち♪",
+                "description": "https://www.nicovideo.jp/watch/sm37288517\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/08/03 00:00\n投稿者：♪くらっち♪ / (ID:23413611)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37288517",
                 "nico_id": "sm37288517",
                 "creator": [
                     "♪くらっち♪"
                 ],
                 "is_archive": true,
-                "added_at": 1777613794.060543,
+                "added_at": 1798616895.681844,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "fTagrUa1Bwk",
+                "id": "xv_AM860cY0",
                 "title": "鋼の抹殺術死【デスノMAD】/【2020/08/02】",
                 "upload_date": "20200802",
-                "description": "https://www.nicovideo.jp/watch/sm37280611\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/08/02 00:00\n投稿者：♪くらっち♪",
+                "description": "https://www.nicovideo.jp/watch/sm37280611\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/08/02 00:00\n投稿者：♪くらっち♪ / (ID:23413611)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37280611",
                 "nico_id": "sm37280611",
                 "creator": [
                     "♪くらっち♪"
                 ],
                 "is_archive": true,
-                "added_at": 1777614716.2248075,
+                "added_at": 1798617003.0074916,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "JxR315Kcy8g",
+                "id": "E5KxFFjrbxs",
                 "title": "鬼滅の夜神【デスノMAD】/【2020/08/01】",
                 "upload_date": "20200801",
-                "description": "https://www.nicovideo.jp/watch/sm37262782\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/08/01 00:00\n投稿者：♪くらっち♪",
+                "description": "https://www.nicovideo.jp/watch/sm37262782\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/08/01 00:00\n投稿者：♪くらっち♪ / (ID:23413611)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37262782",
                 "nico_id": "sm37262782",
                 "creator": [
                     "♪くらっち♪"
                 ],
                 "is_archive": true,
-                "added_at": 1777614349.202912,
+                "added_at": 1798616979.3804836,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "gln44pFWMkk",
+                "id": "UY5v_Ssks4w",
                 "title": "かぐや郎は殺されたい？【DADDY DADDY DOSAN!】/【2020/07/18】",
                 "upload_date": "20200718",
-                "description": "https://www.nicovideo.jp/watch/sm37205125\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/07/18 02:30\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm37205125\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/07/18 02:30\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37205125",
                 "nico_id": "sm37205125",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777610515.269804,
+                "added_at": 1798616895.1351457,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
+            },
+            {
+                "id": "aoZrqWJjKQE",
+                "title": "とある創世の新世界神【Only my deathnote】/【2020/07/01】",
+                "upload_date": "20200701",
+                "description": "https://www.nicovideo.jp/watch/sm37118262\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/07/01 00:54\n投稿者：Light65536 / (ID:58573320)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm37118262",
+                "nico_id": "sm37118262",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "Light65536"
+                ],
+                "is_archive": true,
+                "added_at": 1798617025.6890001
             },
             {
                 "id": "Itj6mwQRdlA",
@@ -7519,17 +7615,17 @@
                 "yt_id": "vKNL57PkAno"
             },
             {
-                "id": "uSeflZra5yk",
+                "id": "10v7biVR4Xk",
                 "title": "ヒバナナ / 夜神月【人力VOCALOID】/【2020/06/05】",
                 "upload_date": "20200605",
-                "description": "https://www.nicovideo.jp/watch/sm36981994\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/06/05 19:20\n投稿者：サバ缶",
+                "description": "https://www.nicovideo.jp/watch/sm36981994\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/06/05 19:20\n投稿者：サバ缶 / (ID:34122254)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36981994",
                 "nico_id": "sm36981994",
                 "creator": [
                     "サバ缶"
                 ],
                 "is_archive": true,
-                "added_at": 1777614402.0079873,
+                "added_at": 1798616995.668747,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "uSeflZra5yk",
@@ -7538,65 +7634,65 @@
                 "tvple_id": ""
             },
             {
-                "id": "QAOovGNGYZA",
+                "id": "3f_1BcreBvc",
                 "title": "Coffin-Light  /【2020/05/19】",
                 "upload_date": "20200519",
-                "description": "https://www.nicovideo.jp/watch/sm36887701\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/05/19 17:09\n投稿者：南風",
+                "description": "https://www.nicovideo.jp/watch/sm36887701\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/05/19 17:09\n投稿者：南風桜餅 / (ID:35118399)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36887701",
                 "nico_id": "sm36887701",
                 "creator": [
                     "南風"
                 ],
                 "is_archive": true,
-                "added_at": 1777550218.4464238,
+                "added_at": 1798616926.5427964,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "k4VXVGpSI2o",
+                "id": "gnEjTZTsX44",
                 "title": "『バカヤロイド』 yagami light coffin dance  /【2020/04/23】",
                 "upload_date": "20200423",
-                "description": "https://www.nicovideo.jp/watch/sm36727726\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/04/23 11:13\n投稿者：労働軍",
+                "description": "https://www.nicovideo.jp/watch/sm36727726\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/04/23 11:13\n投稿者：労働軍 / (ID:68351735)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36727726",
                 "nico_id": "sm36727726",
                 "creator": [
                     "労働軍"
                 ],
                 "is_archive": true,
-                "added_at": 1777595763.3283558,
+                "added_at": 1798617008.9754927,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "Iqfkzyi23bU",
+                "id": "-noQRs50nCY",
                 "title": "バトルノート・アリーナ  /【2020/04/15】",
                 "upload_date": "20200415",
-                "description": "https://www.nicovideo.jp/watch/sm36681029\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/04/15 15:27\n投稿者：まんぼう",
+                "description": "https://www.nicovideo.jp/watch/sm36681029\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/04/15 15:27\n投稿者：まんぼう / (ID:34965910)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36681029",
                 "nico_id": "sm36681029",
                 "creator": [
                     "まんぼう"
                 ],
                 "is_archive": true,
-                "added_at": 1777550229.4343746,
+                "added_at": 1798616892.371684,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "8Wjt1TEGgGA",
+                "id": "NhanoZutM-o",
                 "title": "新世解剖  /【2020/04/12】",
                 "upload_date": "20200412",
-                "description": "https://www.nicovideo.jp/watch/sm36648979\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/04/12 00:00\n投稿者：nkaoobt",
+                "description": "https://www.nicovideo.jp/watch/sm36648979\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/04/12 00:00\n投稿者：nkaoobt / (ID:30742884)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36648979",
                 "nico_id": "sm36648979",
                 "creator": [
                     "nkaoobt"
                 ],
                 "is_archive": true,
-                "added_at": 1777595750.3207154,
+                "added_at": 1798616899.5938296,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "ygvvsX8ti5A",
@@ -7605,170 +7701,202 @@
                 "tvple_id": ""
             },
             {
-                "id": "24dHf8x9oHI",
+                "id": "Dn5TnUVlbY4",
                 "title": "【夜神月聖誕祭'20】キラキラ動画バナナ祭  /【2020/02/29】",
                 "upload_date": "20200229",
-                "description": "https://www.nicovideo.jp/watch/sm36435544\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/29 01:29\n投稿者：Mu_O / Overlord",
+                "description": "https://www.nicovideo.jp/watch/sm36435544\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/29 01:29\n投稿者：Mu_O / Overlord / (ID:55291317)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36435544",
                 "nico_id": "sm36435544",
                 "creator": [
                     "Mu_O"
                 ],
                 "is_archive": true,
-                "added_at": 1777595772.5296195,
+                "added_at": 1798616992.1859753,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "q0OuAXyNOf4",
+                "id": "HaiGr5vDU1M",
                 "title": "新世解剖【音声のみ】/【2020/02/29】",
                 "upload_date": "20200229",
-                "description": "https://www.nicovideo.jp/watch/sm36438799\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/29 20:00\n投稿者：nkaoobt",
+                "description": "https://www.nicovideo.jp/watch/sm36438799\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/29 20:00\n投稿者：nkaoobt / (ID:30742884)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36438799",
                 "nico_id": "sm36438799",
                 "creator": [
                     "nkaoobt"
                 ],
                 "is_archive": true,
-                "added_at": 1777550222.2225618,
+                "added_at": 1798616969.3805046,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "ENovPqNyhns",
+                "id": "uFSTOSNf_8E",
                 "title": "【夜神月聖誕祭'20】まちカドノート  /【2020/02/28】",
                 "upload_date": "20200228",
-                "description": "https://www.nicovideo.jp/watch/sm36429590\n状態：視聴可能 ( 2025/03/28 )\n投稿日時：2020/02/28 00:00\n投稿者：賦笠",
+                "description": "https://www.nicovideo.jp/watch/sm36429590\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 00:00\n投稿者：賦笠 / (ID:33345121)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36429590",
                 "nico_id": "sm36429590",
                 "creator": [
                     "賦笠"
                 ],
                 "is_archive": true,
-                "added_at": 1777613745.91626,
+                "added_at": 1798616877.267845,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "3zjYWoLZUw0",
+                "id": "NzXBvwWXIRc",
                 "title": "私に死神が舞い降りた！ /【2020/02/28】",
                 "upload_date": "20200228",
-                "description": "https://www.nicovideo.jp/watch/sm36430406\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/28 00:00\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm36430406\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 00:00\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36430406",
                 "nico_id": "sm36430406",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777595767.4806957,
+                "added_at": 1798616940.2303264,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "J6xEH04YybI"
             },
             {
-                "id": "lVKsIklDgPs",
+                "id": "UUoBj3Bniq4",
                 "title": "【夜神月聖誕祭'20】モザイクノート  /【2020/02/28】",
                 "upload_date": "20200228",
-                "description": "https://www.nicovideo.jp/watch/sm36430441\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/28 00:01\n投稿者：たっぴ",
+                "description": "https://www.nicovideo.jp/watch/sm36430441\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 00:01\n投稿者：たっぴ / (ID:66883758)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36430441",
                 "nico_id": "sm36430441",
                 "creator": [
                     "たっぴ"
                 ],
                 "is_archive": true,
-                "added_at": 1777610516.3636987,
+                "added_at": 1798616928.2686522,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "-Z9CmCZFx8o",
+                "id": "Mgbi9gRzahg",
                 "title": "【夜神月聖誕祭'20】 Kirasama Scramble!  /【2020/02/28】",
                 "upload_date": "20200228",
-                "description": "https://www.nicovideo.jp/watch/sm36430694\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/28 01:07\n投稿者：C丨E丨L",
+                "description": "https://www.nicovideo.jp/watch/sm36430694\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 01:07\n投稿者：C丨E丨L / (ID:91063543)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36430694",
                 "nico_id": "sm36430694",
                 "creator": [
                     "C丨E丨L"
                 ],
                 "is_archive": true,
-                "added_at": 1777614192.7974653,
+                "added_at": 1798616944.3166795,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "nOoPnXfT6uM",
+                "id": "BuFDP6EP_Kw",
                 "title": "【夜神月聖誕祭'20】kirakira dice  /【2020/02/28】",
                 "upload_date": "20200228",
-                "description": "https://www.nicovideo.jp/watch/sm36430761\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/28 01:26\n投稿者：C丨E丨L",
+                "description": "https://www.nicovideo.jp/watch/sm36430761\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 01:26\n投稿者：C丨E丨L / (ID:91063543)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36430761",
                 "nico_id": "sm36430761",
                 "creator": [
                     "C丨E丨L"
                 ],
                 "is_archive": true,
-                "added_at": 1777614125.210441,
+                "added_at": 1798616936.2495127,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "Suv0K1dxMzE",
+                "id": "KvHORhHm4uM",
+                "title": "【バカヤロイド】迷い神オーバーキル！OP「はっぴぃ まつだぁ」/【2020/02/28】",
+                "upload_date": "20200228",
+                "description": "https://www.youtube.com/watch?v=ymdUTnzUnO4 _ v=ymdUTnzUnO4\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 20:03\n投稿者：ネロ / (https://www.youtube.com/@Nero_JOJO)\n-\n出典：オリジナルより保存 _ ( DL - 2026/12/29 )",
+                "original_link": "https://www.youtube.com/watch?v=ymdUTnzUnO4 _ v=ymdUTnzUnO4",
+                "nico_id": null,
+                "yt_id": "ymdUTnzUnO4",
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "ネロ"
+                ],
+                "is_archive": true,
+                "added_at": 1798617005.6641047
+            },
+            {
+                "id": "JYcZ4g3UBbM",
+                "title": "おどるポンポコリンMADs☆  /【2020/02/23】",
+                "upload_date": "20200223",
+                "description": "https://www.nicovideo.jp/watch/sm36410165\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/23 22:36\n投稿者：brobro tv♤ / (ID:54019932)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm36410165",
+                "nico_id": "sm36410165",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "brobro tv♤"
+                ],
+                "is_archive": true,
+                "added_at": 1798616964.942842
+            },
+            {
+                "id": "ZeMucpk1Jxc",
                 "title": "僕のヒーローシンセカイ (文化祭編)  /【2020/02/08】",
                 "upload_date": "20200208",
-                "description": "https://www.nicovideo.jp/watch/sm36337473\n状態：視聴可能 ( 2025/03/28 )\n投稿日時：2020/02/08 22:52\n投稿者：Nex",
+                "description": "https://www.nicovideo.jp/watch/sm36337473\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/08 22:52\n投稿者：Nex / (ID:55544787)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36337473",
                 "nico_id": "sm36337473",
                 "creator": [
                     "Nex"
                 ],
                 "is_archive": true,
-                "added_at": 1777279650.0274932,
+                "added_at": 1798616888.6733158,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "3mPorRGLghM",
+                "id": "ME9-EFCT0I0",
                 "title": "【東方新世界】キラ偶像に世界を委ねて ～ Idoratrize New World  /【2020/01/31】",
                 "upload_date": "20200131",
-                "description": "https://www.nicovideo.jp/watch/sm36297670\n状態：視聴可能 ( 2025/03/28 )\n投稿日時：2020/01/31 00:50\n投稿者：C丨E丨L",
+                "description": "https://www.nicovideo.jp/watch/sm36297670\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/01/31 00:50\n投稿者：C丨E丨L / (ID:91063543)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36297670",
                 "nico_id": "sm36297670",
                 "creator": [
                     "C丨E丨L"
                 ],
                 "is_archive": true,
-                "added_at": 1777610483.9487748,
+                "added_at": 1798616869.9851933,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "5WYBrScURc0",
+                "id": "noVMOM-2Cm0",
                 "title": "千本バナナ  /【2020/01/16】",
                 "upload_date": "20200116",
-                "description": "https://www.nicovideo.jp/watch/sm36233503\n状態：視聴可能 ( 2025/03/28 )\n投稿日時：2020/01/16 10:10\n投稿者：ゼロ",
+                "description": "https://www.nicovideo.jp/watch/sm36233503\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/01/16 10:10\n投稿者：ゼロ / (ID:90768691)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36233503",
                 "nico_id": "sm36233503",
                 "creator": [
                     "ゼロ"
                 ],
                 "is_archive": true,
-                "added_at": 1777595772.8276725,
+                "added_at": 1798616985.7638366,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "rqrwVG1yKXs",
+                "id": "Sw17P-8YkiE",
                 "title": "キラいわよ！ /【2020/12/19】",
                 "upload_date": "2020/12/19",
-                "description": "https://www.nicovideo.jp/watch/sm37981837\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/12/19 00:04\n投稿者：茶々丸の内",
+                "description": "https://www.nicovideo.jp/watch/sm37981837\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/12/19 00:04\n投稿者：茶々丸の内 / (ID:93579959)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37981837",
                 "nico_id": "sm37981837",
                 "creator": [
@@ -7776,26 +7904,26 @@
                     "とげ"
                 ],
                 "is_archive": true,
-                "added_at": 1777613728.326952,
+                "added_at": 1798616924.5711803,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
-                "yt_id": "",
+                "yt_id": null,
                 "archive_id": "rqrwVG1yKXs",
                 "archive_nico_id": "",
                 "tvple_id": ""
             },
             {
-                "id": "XRP_c1bCHc4",
+                "id": "sU_oWSW3xQk",
                 "title": "竜崎さんは捕まえたい！【バカヤロイド×宇崎ちゃんOP】/【2020/11/28】",
                 "upload_date": "2020/11/28",
-                "description": "https://www.nicovideo.jp/watch/sm37882905\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/11/28 19:01\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm37882905\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/11/28 19:01\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37882905",
                 "nico_id": "sm37882905",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777613807.8064208,
+                "added_at": 1798616992.8423278,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "Vax_2QtXW-o",
@@ -7804,17 +7932,17 @@
                 "tvple_id": ""
             },
             {
-                "id": "xjprjypx434",
+                "id": "ZveTrTrMPrc",
                 "title": "ルマツダ / 夜神月  /【2020/08/04】",
                 "upload_date": "2020/08/04",
-                "description": "https://www.nicovideo.jp/watch/sm37297639\n状態：視聴可能 ( 2025/04/03 )\n投稿日時：2020/08/04 21:00\n投稿者：nkaoobt",
+                "description": "https://www.nicovideo.jp/watch/sm37297639\n状態：視聴可能 ( 2026/12/30 )\n投稿日時：2020/08/04 21:00\n投稿者：nkaoobt / (ID:30742884)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm37297639",
                 "nico_id": "sm37297639",
                 "creator": [
                     "nkaoobt"
                 ],
                 "is_archive": true,
-                "added_at": 1777614393.760596,
+                "added_at": 1798616951.3829942,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "cFiv_KjAZfU",
@@ -7823,20 +7951,20 @@
                 "tvple_id": ""
             },
             {
-                "id": "x1gYzeCL0qU",
+                "id": "qhBII20UQXw",
                 "title": "恋する夜神月（バカヤロイド）「書いていこう！」/【2020/02/28】",
                 "upload_date": "2020/02/28",
-                "description": "https://www.nicovideo.jp/watch/sm36430433\n状態：視聴可能 ( 2025/03/31 )\n投稿日時：2020/02/28 00:06\n投稿者：とげ/togexys",
+                "description": "https://www.nicovideo.jp/watch/sm36430433\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2020/02/28 00:06\n投稿者：togexys / (ID:46193618)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36430433",
                 "nico_id": "sm36430433",
                 "creator": [
                     "とげ"
                 ],
                 "is_archive": true,
-                "added_at": 1777614248.4226766,
+                "added_at": 1798616884.0121658,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
-                "yt_id": "",
+                "yt_id": null,
                 "archive_id": "x1gYzeCL0qU",
                 "archive_nico_id": "",
                 "tvple_id": ""
@@ -7847,52 +7975,84 @@
         "playlist_title": "2019年",
         "videos": [
             {
-                "id": "67zyza-_Gkg",
+                "id": "N48YDeRHwr4",
                 "title": "(short)夜神月の消失  /【2019/12/24】",
                 "upload_date": "20191224",
-                "description": "https://www.nicovideo.jp/watch/sm36126031\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/12/24 00:06\n投稿者：ゼロ",
+                "description": "https://www.nicovideo.jp/watch/sm36126031\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/12/24 00:06\n投稿者：ゼロ / (ID:90768691)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36126031",
                 "nico_id": "sm36126031",
                 "creator": [
                     "ゼロ"
                 ],
                 "is_archive": true,
-                "added_at": 1777610475.4097314,
+                "added_at": 1798616929.4203494,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "gvM4S1CUon0",
+                "id": "cixsAA9fiMw",
                 "title": "バカっていった方がバカなんだぁ！！！！！！！！！！！ /【2019/12/15】",
                 "upload_date": "20191215",
-                "description": "https://www.nicovideo.jp/watch/sm36089077\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/12/15 15:29\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm36089077\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/12/15 15:29\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36089077",
                 "nico_id": "sm36089077",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777610486.2008421,
+                "added_at": 1798616901.9731386,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "MucyM85Umdw",
+                "id": "klbHIXNcJuw",
                 "title": "きらら迷路帖【バカヤロイド】/【2019/12/01】",
                 "upload_date": "20191201",
-                "description": "https://www.nicovideo.jp/watch/sm36025462\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/12/01 00:38\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm36025462\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/12/01 00:38\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm36025462",
                 "nico_id": "sm36025462",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777614267.835893,
+                "added_at": 1798617023.0818453,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "tfKc4R8_Qeo"
+            },
+            {
+                "id": "ptEW5m7bPNk",
+                "title": "メガロバナナ  /【2019/11/23】",
+                "upload_date": "20191123",
+                "description": "https://www.nicovideo.jp/watch/sm35990060\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/11/23 00:28\n投稿者：Light65536 / (ID:58573320)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm35990060",
+                "nico_id": "sm35990060",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "Light65536"
+                ],
+                "is_archive": true,
+                "added_at": 1798616946.54412
+            },
+            {
+                "id": "nT4VPkwmHjc",
+                "title": "バカっていった方がバカなんだぁ！！！！！！！！！！！ /【2019/11/22】",
+                "upload_date": "20191122",
+                "description": "https://www.nicovideo.jp/watch/sm35989411\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/11/22 22:21\n投稿者：ワOdess / (ID:26365413)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm35989411",
+                "nico_id": "sm35989411",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "ワOdess"
+                ],
+                "is_archive": true,
+                "added_at": 1798616908.36691
             },
             {
                 "id": "sHn9CfRLmWQ",
@@ -7911,17 +8071,17 @@
                 "yt_id": "ol3PcdDC7Ck"
             },
             {
-                "id": "fAFLZVHQxXY",
+                "id": "qoEK8XYCHKs",
                 "title": "【東方新世界】神さびた新世界～Yagami Foughten World  /【2019/10/13】",
                 "upload_date": "20191013",
-                "description": "https://www.nicovideo.jp/watch/sm35807813\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/10/13 15:22\n投稿者：C丨E丨L",
+                "description": "https://www.nicovideo.jp/watch/sm35807813\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/10/13 15:22\n投稿者：C丨E丨L / (ID:91063543)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35807813",
                 "nico_id": "sm35807813",
                 "creator": [
                     "C丨E丨L"
                 ],
                 "is_archive": true,
-                "added_at": 1777613609.273641,
+                "added_at": 1798616898.9680865,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
@@ -7943,145 +8103,177 @@
                 "yt_id": "RQ_fmCHDDG0"
             },
             {
-                "id": "hu5yAW9apTw",
+                "id": "WP9pu1LlVYI",
                 "title": "⌬_テクニック  /【2019/09/01】",
                 "upload_date": "20190901",
-                "description": "https://www.nicovideo.jp/watch/sm35625618\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/09/01 22:44\n投稿者：49388089HELLO",
+                "description": "https://www.nicovideo.jp/watch/sm35625618\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/09/01 22:44\n投稿者：49388089HELLO / (ID:56207487)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )\n-\nhttps://x.com/BAKAYALOID_ARC/status/2137781447394218241",
                 "original_link": "https://www.nicovideo.jp/watch/sm35625618",
                 "nico_id": "sm35625618",
                 "creator": [
                     "49388089HELLO"
                 ],
                 "is_archive": true,
-                "added_at": 1777550233.3513496,
+                "added_at": 1798616916.7249892,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "fIhG3Vtnggs",
+                "id": "yGOB_4b3dmg",
                 "title": "【東方新世界】狂気のキラ～ Invisible New World  /【2019/08/27】",
                 "upload_date": "20190827",
-                "description": "https://www.nicovideo.jp/watch/sm35597470\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/08/27 14:31\n投稿者：C丨E丨L",
+                "description": "https://www.nicovideo.jp/watch/sm35597470\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/08/27 14:31\n投稿者：C丨E丨L / (ID:91063543)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35597470",
                 "nico_id": "sm35597470",
                 "creator": [
                     "C丨E丨L"
                 ],
                 "is_archive": true,
-                "added_at": 1777614507.997359,
+                "added_at": 1798616894.7974072,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "deOzx3xVCV4",
+                "id": "Iwytd_nO_5Q",
                 "title": "粉よ、来い  /【2019/08/14】",
                 "upload_date": "20190814",
-                "description": "https://www.nicovideo.jp/watch/sm35535243\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/08/14 04:05\n投稿者：たっぴ",
+                "description": "https://www.nicovideo.jp/watch/sm35535243\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/08/14 04:05\n投稿者：たっぴ / (ID:66883758)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35535243",
                 "nico_id": "sm35535243",
                 "creator": [
                     "たっぴ"
                 ],
                 "is_archive": true,
-                "added_at": 1777279656.6046102,
+                "added_at": 1798616948.3602636,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "-8t_jfHhOEw",
+                "id": "Bp5AswK3pv4",
                 "title": "神よ、来い  /【2019/08/14】",
                 "upload_date": "20190814",
-                "description": "https://www.nicovideo.jp/watch/sm35537474\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/08/14 19:03\n投稿者：ゼロ",
+                "description": "https://www.nicovideo.jp/watch/sm35537474\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/08/14 19:03\n投稿者：ゼロ / (ID:90768691)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35537474",
                 "nico_id": "sm35537474",
                 "creator": [
                     "ゼロ"
                 ],
                 "is_archive": true,
-                "added_at": 1777614540.9895227,
+                "added_at": 1798616993.6115031,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "OlNqcXGqgrY",
+                "id": "jMm7774rObc",
                 "title": "ダンガン何キラ撃てる？OP 「お願いマッサツ」/【2019/08/06】",
                 "upload_date": "20190806",
-                "description": "https://www.nicovideo.jp/watch/sm35500513\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/08/06 18:01\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm35500513\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/08/06 18:01\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35500513",
                 "nico_id": "sm35500513",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777614215.4385314,
+                "added_at": 1798616974.5728137,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "juTTHGFkvrM"
             },
             {
-                "id": "Shf4rde60K4",
+                "id": "Ec5vrTIQoqQ",
                 "title": "【東方新世界】リジッドニューワールド  /【2019/07/31】",
                 "upload_date": "20190731",
-                "description": "https://www.nicovideo.jp/watch/sm35473284\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/07/31 15:56\n投稿者：ペディックス",
+                "description": "https://www.nicovideo.jp/watch/sm35473284\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/31 15:56\n投稿者：ペディックス / (ID:89529817)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35473284",
                 "nico_id": "sm35473284",
                 "creator": [
                     "ペディックス"
                 ],
                 "is_archive": true,
-                "added_at": 1777595783.8380466,
+                "added_at": 1798616975.2944179,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "tcXyTVfe3vQ",
+                "id": "Pt1Rb9v2xhU",
                 "title": "ラキ  /【2019/07/28】",
                 "upload_date": "20190728",
-                "description": "https://www.nicovideo.jp/watch/sm35461590\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/07/28 19:24\n投稿者：Mitei",
+                "description": "https://www.nicovideo.jp/watch/sm35461590\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/28 19:24\n投稿者：Mitei / (ID:52981939)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35461590",
                 "nico_id": "sm35461590",
                 "creator": [
                     "Mitei"
                 ],
                 "is_archive": true,
-                "added_at": 1777550214.4455252,
+                "added_at": 1798617021.6670547,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "LfuFO5w2cgA",
+                "id": "0ZfEG8uvGGc",
+                "title": "God from the new world  /【2019/07/25】",
+                "upload_date": "20190725",
+                "description": "https://www.nicovideo.jp/watch/sm35447411\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/25 18:22\n投稿者：四角 / (ID:53544568)\n-\n出典：オリジナルより保存 _ ( DL - 2026/12/29 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm35447411",
+                "nico_id": "sm35447411",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "四角"
+                ],
+                "is_archive": true,
+                "added_at": 1798616997.7703037
+            },
+            {
+                "id": "uk1beUeQAog",
                 "title": "【音声のみ】無重力シューティング  /【2019/07/19】",
                 "upload_date": "20190719",
-                "description": "https://www.nicovideo.jp/watch/sm35422676\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/07/19 21:27\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm35422676\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/19 21:27\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35422676",
                 "nico_id": "sm35422676",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777279659.344993,
+                "added_at": 1798616888.3356688,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "U1ReTQlXXIE",
+                "id": "zYsL43oL_v8",
+                "title": "バカヤロイド比較動画　『ディスノート星人』/【2019/07/18】",
+                "upload_date": "20190718",
+                "description": "https://www.nicovideo.jp/watch/sm35418534\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/18 21:20\n投稿者：りんりん / (ID:80913009)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm35418534",
+                "nico_id": "sm35418534",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "りんりん"
+                ],
+                "is_archive": true,
+                "added_at": 1798616971.9838376
+            },
+            {
+                "id": "NAqWlgnaJrQ",
                 "title": "パッパラ☆BANANA  /【2019/06/23】",
                 "upload_date": "20190623",
-                "description": "https://www.nicovideo.jp/watch/sm35300926\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/06/23 08:57\n投稿者：サバ缶",
+                "description": "https://www.nicovideo.jp/watch/sm35300926\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/06/23 08:57\n投稿者：サバ缶 / (ID:34122254)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35300926",
                 "nico_id": "sm35300926",
                 "creator": [
                     "サバ缶"
                 ],
                 "is_archive": true,
-                "added_at": 1777613624.2659066,
+                "added_at": 1798616959.1836312,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "U1ReTQlXXIE",
@@ -8090,209 +8282,225 @@
                 "tvple_id": ""
             },
             {
-                "id": "vj_Dhp_Poa0",
+                "id": "r9k8wAXVWOc",
                 "title": "【東方新世界】小さな新世界の神  /【2019/05/31】",
                 "upload_date": "20190531",
-                "description": "https://www.nicovideo.jp/watch/sm35199962\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/05/31 19:47\n投稿者：ペディックス",
+                "description": "https://www.nicovideo.jp/watch/sm35199962\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/05/31 19:47\n投稿者：ペディックス / (ID:89529817)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35199962",
                 "nico_id": "sm35199962",
                 "creator": [
                     "ペディックス"
                 ],
                 "is_archive": true,
-                "added_at": 1777279649.7532604,
+                "added_at": 1798616915.5048146,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "hM81urmQni4",
+                "id": "qJATEakmQLY",
                 "title": "YOUKAI_KIRA_ZONE  /【2019/05/30】",
                 "upload_date": "20190530",
-                "description": "https://www.nicovideo.jp/watch/sm35196296\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/05/30 23:10\n投稿者：きらっち",
+                "description": "https://www.nicovideo.jp/watch/sm35196296\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/05/30 23:10\n投稿者：きらっち / (ID:88639414)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35196296",
                 "nico_id": "sm35196296",
                 "creator": [
                     "きらっち"
                 ],
                 "is_archive": true,
-                "added_at": 1777595771.2591293,
+                "added_at": 1798617015.4226613,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "NFMxkq1f4Cs",
+                "id": "HadRi2YJR5E",
                 "title": "令和れいわレイワれいワレいわレイわれイワれいわ令和僕に与えられた使命!  /【2019/04/28】",
                 "upload_date": "20190428",
-                "description": "https://www.nicovideo.jp/watch/sm35041061\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/04/28 22:56\n投稿者：만능열차",
+                "description": "https://www.nicovideo.jp/watch/sm35041061\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/04/28 22:56\n投稿者：만능열차 / (ID:73056902)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35041061",
                 "nico_id": "sm35041061",
                 "creator": [
                     "만능열차"
                 ],
                 "is_archive": true,
-                "added_at": 1777610503.3627386,
+                "added_at": 1798616869.9803796,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "sRngs6AK_mM",
+                "id": "_Zvv19WG51g",
                 "title": "【メドレー単品】BAKAYAROOOO!!  /【2019/04/26】",
                 "upload_date": "20190426",
-                "description": "https://www.nicovideo.jp/watch/sm35028032\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/04/26 18:00\n投稿者：ハチェット",
+                "description": "https://www.nicovideo.jp/watch/sm35028032\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/04/26 18:00\n投稿者：ハチェット / (ID:47566407)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35028032",
                 "nico_id": "sm35028032",
                 "creator": [
                     "ハチェット"
                 ],
                 "is_archive": true,
-                "added_at": 1777279636.5048282,
+                "added_at": 1798616966.3894868,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "SGRN-fdNBIU",
+                "id": "5gPV97Kn1co",
                 "title": "明日また余計なことをするなと指示して置いただろうが！ /【2019/03/21】",
                 "upload_date": "20190321",
-                "description": "https://www.nicovideo.jp/watch/sm34815268\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/03/21 14:02\n投稿者：四角",
+                "description": "https://www.nicovideo.jp/watch/sm34815268\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/03/21 14:02\n投稿者：四角 / (ID:53544568)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34815268",
                 "nico_id": "sm34815268",
                 "creator": [
                     "四角"
                 ],
                 "is_archive": true,
-                "added_at": 1777595743.3906038,
+                "added_at": 1798616902.3912888,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "Y5dADLTcf58",
+                "id": "9sqLMwA_dBY",
                 "title": "KEMURIKIRA  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34687118\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/28 00:00\n投稿者：四角",
+                "description": "https://www.nicovideo.jp/watch/sm34687118\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/28 00:00\n投稿者：四角 / (ID:53544568)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34687118",
                 "nico_id": "sm34687118",
                 "creator": [
                     "四角"
                 ],
                 "is_archive": true,
-                "added_at": 1777610486.0375705,
+                "added_at": 1798616952.2497942,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "hwrpnK8ZSfg",
+                "id": "K0dgXhxsiXc",
+                "title": "バカヤロイドの奇跡　全部組み合わせてみた  /【2019/02/28】",
+                "upload_date": "20190228",
+                "description": "https://www.nicovideo.jp/watch/sm34697525\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/28 00:00\n投稿者：kai / (ID:17652810)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm34697525",
+                "nico_id": "sm34697525",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "kai"
+                ],
+                "is_archive": true,
+                "added_at": 1798616970.8396668
+            },
+            {
+                "id": "jc0stGaCcrw",
                 "title": "TrancingDeath【Trancing_Pulse×バカヤロイド】/【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34701062\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/28 00:00\n投稿者：めがっちP",
+                "description": "https://www.nicovideo.jp/watch/sm34701062\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/28 00:00\n投稿者：めがっちP / (ID:32781937)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34701062",
                 "nico_id": "sm34701062",
                 "creator": [
                     "めがっちP"
                 ],
                 "is_archive": true,
-                "added_at": 1777550234.6366093,
+                "added_at": 1798616898.7611213,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "tlDClwS57T4",
+                "id": "6jgEi_NRrgE",
                 "title": "【夜神月聖誕祭'19】やがみ様は殺させたい～天才たちの頭脳戦～  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34701457\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/28 00:00\n投稿者：賦笠",
+                "description": "https://www.nicovideo.jp/watch/sm34701457\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/28 00:00\n投稿者：賦笠 / (ID:33345121)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34701457",
                 "nico_id": "sm34701457",
                 "creator": [
                     "賦笠"
                 ],
                 "is_archive": true,
-                "added_at": 1777613690.0131767,
+                "added_at": 1798616890.8457959,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "OhXVdTic1gQ",
+                "id": "tXiBty-ANe8",
                 "title": "キラっとキラキラっ♡  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34702052\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/28 00:00\n投稿者：岩鉄ハガネール",
+                "description": "https://www.nicovideo.jp/watch/sm34702052\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/28 00:00\n投稿者：岩鉄ハガネール / (ID:45111275)\n-\n出典：オリジナルより保存 _ ( DL - 2019/04/20 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34702052",
                 "nico_id": "sm34702052",
                 "creator": [
                     "岩鉄ハガネール"
                 ],
                 "is_archive": true,
-                "added_at": 1777550212.1819553,
+                "added_at": 1798616876.7489011,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "yrzdXMlruXY",
+                "id": "aru28PGZdcc",
                 "title": "LET'S GO NEW WORLD!!【バカヤロイド×LET'S GO HAPPY!!】/【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34701615\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/28 00:00\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm34701615\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/02/28 00:00\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34701615",
                 "nico_id": "sm34701615",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777613717.8397949,
+                "added_at": 1798616972.3679273,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "Sh0nBA47ahc",
+                "id": "tqxjF20Vbmc",
                 "title": "夜神月のグルメレース  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34702168\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/02/28 00:01\n投稿者：メアリー",
+                "description": "https://www.nicovideo.jp/watch/sm34702168\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/02/28 00:01\n投稿者：メアリー / (ID:67070940)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34702168",
                 "nico_id": "sm34702168",
                 "creator": [
                     "メアリー"
                 ],
                 "is_archive": true,
-                "added_at": 1777279646.3990397,
+                "added_at": 1798617025.1576762,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "L5zFPA_ZMM4",
+                "id": "Ke1RDHA_AHU",
                 "title": "マツダと神デレラ　HDリマスター版  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34702636\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/02/28 02:03\n投稿者：ゴギガガガギゴ",
+                "description": "https://www.nicovideo.jp/watch/sm34702636\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/02/28 02:03\n投稿者：ゴギガガガギゴ / (ID:8675228)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34702636",
                 "nico_id": "sm34702636",
                 "creator": [
                     "ゴギガガガギゴ"
                 ],
                 "is_archive": true,
-                "added_at": 1777550214.0419514,
+                "added_at": 1798616944.3641584,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "HkuwvQw3sqs",
+                "id": "7hxRlbug0LY",
                 "title": "月のダンス  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34707012\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/02/28 22:47\n投稿者：サバ缶",
+                "description": "https://www.nicovideo.jp/watch/sm34707012\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/02/28 22:47\n投稿者：サバ缶 / (ID:34122254)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34707012",
                 "nico_id": "sm34707012",
                 "creator": [
                     "サバ缶"
                 ],
                 "is_archive": true,
-                "added_at": 1777613946.994791,
+                "added_at": 1798616911.4854035,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "HkuwvQw3sqs",
@@ -8301,36 +8509,52 @@
                 "tvple_id": ""
             },
             {
-                "id": "L9mOjMiFaIs",
+                "id": "EkaE1ufFSsY",
                 "title": "キラのおしごと!  /【2019/02/28】",
                 "upload_date": "20190228",
-                "description": "https://www.nicovideo.jp/watch/sm34707348\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/02/28 23:58\n投稿者：SilverHT",
+                "description": "https://www.nicovideo.jp/watch/sm34707348\n状態：視聴可能 ( 2026/12/27 )\n投稿日時：2019/02/28 23:58\n投稿者：SilverHT / (ID:55232344)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34707348",
                 "nico_id": "sm34707348",
                 "creator": [
                     "SilverHT"
                 ],
                 "is_archive": true,
-                "added_at": 1777279666.7883806,
+                "added_at": 1798616982.676825,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
-                "yt_id": "",
+                "yt_id": null,
                 "archive_id": "L9mOjMiFaIs",
                 "archive_nico_id": "",
                 "tvple_id": ""
             },
             {
-                "id": "gqQqv7i4rVI",
+                "id": "QGO4Z5zTeIw",
+                "title": "【比較動画】マツダダダダ天使  /【2019/02/24】",
+                "upload_date": "20190224",
+                "description": "https://www.nicovideo.jp/watch/sm34682264\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/24 05:09\n投稿者：犬ですよろしくお願いします / (ID:50887840)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
+                "original_link": "https://www.nicovideo.jp/watch/sm34682264",
+                "nico_id": "sm34682264",
+                "yt_id": null,
+                "is_nico_viewable": true,
+                "is_yt_viewable": true,
+                "creator": [
+                    "犬ですよろしくお願いします"
+                ],
+                "is_archive": true,
+                "added_at": 1798616975.5849664
+            },
+            {
+                "id": "ZdGoiM-DApM",
                 "title": "Intensive Luna Unit  /【2019/02/18】",
                 "upload_date": "20190218",
-                "description": "https://www.nicovideo.jp/watch/sm34650406\n状態：視聴可能 ( 2025/02/07 )\n投稿日時：2019/02/18 00:42\n投稿者：サバ缶",
+                "description": "https://www.nicovideo.jp/watch/sm34650406\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/18 00:42\n投稿者：サバ缶 / (ID:34122254)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34650406",
                 "nico_id": "sm34650406",
                 "creator": [
                     "サバ缶"
                 ],
                 "is_archive": true,
-                "added_at": 1777550206.9188743,
+                "added_at": 1798616981.4508424,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "archive_id": "gqQqv7i4rVI",
@@ -8339,33 +8563,33 @@
                 "tvple_id": ""
             },
             {
-                "id": "rNOXsreUD28",
+                "id": "aILtQBCjseI",
                 "title": "名探偵粉ン  /【2019/02/10】",
                 "upload_date": "20190210",
-                "description": "https://www.nicovideo.jp/watch/sm34609877\n状態：視聴可能 ( 2024/12/07 )\n投稿日時：2019/02/10 19:11\n投稿者：シン世界 (ID:31245510)",
+                "description": "https://www.nicovideo.jp/watch/sm34609877\n状態：視聴可能 ( 2026/12/26 )\n投稿日時：2019/02/10 19:11\n投稿者：シン世界 / (ID:31245510)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm34609877",
                 "nico_id": "sm34609877",
                 "creator": [
                     "シン世界"
                 ],
                 "is_archive": true,
-                "added_at": 1777550222.8050013,
+                "added_at": 1798616877.451345,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
             },
             {
-                "id": "29m3b2RueZw",
+                "id": "zDBlXcLNlCk",
                 "title": "キラッ！とマーチ 【キララ軍曹】/【2019/07/13】",
                 "upload_date": "2019/07/13",
-                "description": "https://www.nicovideo.jp/watch/sm35394573\n状態：視聴可能 ( 2025/03/26 )\n投稿日時：2019/07/13 18:06\n投稿者：TB",
+                "description": "https://www.nicovideo.jp/watch/sm35394573\n状態：視聴可能 ( 2026/12/29 )\n投稿日時：2019/07/13 18:06\n投稿者：TB / (ID:64948991)\n-\n出典：オリジナルより保存 _ ( DL - 2026/09/11 )",
                 "original_link": "https://www.nicovideo.jp/watch/sm35394573",
                 "nico_id": "sm35394573",
                 "creator": [
                     "TB"
                 ],
                 "is_archive": true,
-                "added_at": 1777614558.0948768,
+                "added_at": 1798617028.8389318,
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": "r3hgmhDkXBo",
@@ -22524,6 +22748,38 @@
                 "yt_id": null
             },
             {
+                "id": "XEusytpqIoU",
+                "title": "???  /【200?/??/??】",
+                "upload_date": "20260327",
+                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：不明\n原曲：ワールドイズマイン\n-\n出典：転載動画より保存 _ ( DL - 2026/03/26 )\nhttps://www.youtube.com/watch?v=kKEqaQe94ys",
+                "original_link": "https://www.nicovideo.jp/watch/sm",
+                "nico_id": null,
+                "creator": [
+                    "Unknown"
+                ],
+                "is_archive": true,
+                "added_at": 1777610519.437761,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
+                "id": "s3dwQ88XnDo",
+                "title": "ヤガミストーリー「不死身のドガボン戦」【ですのＭＡＤ】/【20??/??/??】",
+                "upload_date": "20260327",
+                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2010/01/25 11:33",
+                "original_link": "https://www.nicovideo.jp/watch/sm",
+                "nico_id": null,
+                "creator": [
+                    "Unknown"
+                ],
+                "is_archive": true,
+                "added_at": 1777279666.8854132,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
                 "id": "_vdekOk9DbQ",
                 "title": "【東方新世界】新たしきヤガミの血 ～ New　World　(おまけ付き)  /【2009/12/31】",
                 "upload_date": "20091231",
@@ -24156,22 +24412,6 @@
                 "added_at": 1787167600.8272011
             },
             {
-                "id": "rthzwZ_FceY",
-                "title": "ﾃﾞﾂﾉﾃ  /【2009/06/30】",
-                "upload_date": "20090630",
-                "description": "https://www.nicovideo.jp/watch/sm7494532\n状態：株式会社バップによる権利者削除\n投稿日時：2009/06/30 17:53\n投稿者：??? / (ID:???????)\n-\n出典：転載動画より保存 _ ( DL - 2026/03/04 )\nhttps://www.nicovideo.jp/watch/sm14406932",
-                "original_link": "https://www.nicovideo.jp/watch/sm7494532",
-                "nico_id": "sm7494532",
-                "creator": [
-                    "???"
-                ],
-                "is_archive": true,
-                "added_at": 1777595747.8901956,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
-            {
                 "id": "YGZGL2jvE1w",
                 "title": "【デスノート】各国のキラの高笑いを検証してみる  /【2009/06/30】",
                 "upload_date": "20090630",
@@ -25188,6 +25428,70 @@
                 "yt_id": null
             },
             {
+                "id": "sMace95JS88",
+                "title": "【逆再生デスノMAD】FF6「決戦のふざけるな」【動画版】/【2008/??/??】",
+                "upload_date": "20260327",
+                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2008/08/19 11:28",
+                "original_link": "https://www.nicovideo.jp/watch/sm",
+                "nico_id": null,
+                "creator": [
+                    "Unknown"
+                ],
+                "is_archive": true,
+                "added_at": 1777595771.3483567,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
+                "id": "ZOF5Y_FktV0",
+                "title": "【作業用YGM】デスノート音系MAD集  /【20??/??/??】",
+                "upload_date": "20260327",
+                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2010/01/26 10:46",
+                "original_link": "https://www.nicovideo.jp/watch/sm",
+                "nico_id": null,
+                "creator": [
+                    "Unknown"
+                ],
+                "is_archive": true,
+                "added_at": 1777610474.4932575,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
+                "id": "CTcmHdbrjew",
+                "title": "【新世界の神が】ニューワールドイズマイン【恐らく歌ってくれた】　(静止画)  /【2008/??/??】",
+                "upload_date": "20260327",
+                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2008/10/13 14:30",
+                "original_link": "https://www.nicovideo.jp/watch/sm",
+                "nico_id": null,
+                "creator": [
+                    "Unknown"
+                ],
+                "is_archive": true,
+                "added_at": 1777614115.8430643,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
+                "id": "rthzwZ_FceY",
+                "title": "ﾃﾞﾂﾉﾃ  /【2009/06/30】",
+                "upload_date": "20090630",
+                "description": "https://www.nicovideo.jp/watch/sm7494532\n状態：株式会社バップによる権利者削除\n投稿日時：2009/06/30 17:53\n投稿者：??? / (ID:???????)\n-\n出典：転載動画より保存 _ ( DL - 2026/03/04 )\nhttps://www.nicovideo.jp/watch/sm14406932",
+                "original_link": "https://www.nicovideo.jp/watch/sm7494532",
+                "nico_id": "sm7494532",
+                "creator": [
+                    "???"
+                ],
+                "is_archive": true,
+                "added_at": 1777595747.8901956,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "yt_id": null
+            },
+            {
                 "id": "wSGVDGCTWEo",
                 "title": "【デスノートMAD】DEATHHEATS　(フルver)  /【2008/12/31】",
                 "upload_date": "20081231",
@@ -25236,6 +25540,22 @@
                 "added_at": 1784275044.8528273
             },
             {
+                "id": "rQivzUYiSGg",
+                "title": "【デスノート】夜神月のグルメレース（字幕付き）/【2008/12/21】/【現存未確認】",
+                "upload_date": "20081221",
+                "description": "https://www.nicovideo.jp/watch/sm5612831\n状態：株式会社バップによる権利者削除\n投稿日時：2008/12/21 14:09\n投稿者：うじゃら / (ID:3394397)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5612831",
+                "nico_id": "sm5612831",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "うじゃら"
+                ],
+                "is_archive": true,
+                "added_at": 1798616879.9147809
+            },
+            {
                 "id": "hb1xrGUJS8Q",
                 "title": "【動画版完成↓】抹殺特区まっつぁんつぁん【サンドキャニオン】/【2008/12/21】/【現存未確認(一部のみ現存)】",
                 "upload_date": "20081221",
@@ -25282,6 +25602,22 @@
                 ],
                 "is_archive": true,
                 "added_at": 1784275100.1670506
+            },
+            {
+                "id": "XhNX68UTJ-U",
+                "title": "アフォな月【デスノートＭＡＤ】/【2008/12/16】/【現存未確認】",
+                "upload_date": "20081216",
+                "description": "https://www.nicovideo.jp/watch/sm5566375\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/12/16 17:37\n投稿者：うじゃら / (ID:3394397)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5566375",
+                "nico_id": "sm5566375",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "うじゃら"
+                ],
+                "is_archive": true,
+                "added_at": 1798617011.466961
             },
             {
                 "id": "3kFIaUUsfAs",
@@ -25412,6 +25748,38 @@
                 "added_at": 1784275342.1141686
             },
             {
+                "id": "QWLZ6ViVOkw",
+                "title": "夜神月でアッーウッウッイネイネ→ネイティブまつだぁぁぁぁ 結合Ver.  /【2008/11/22】/【現存未確認】/【現存未確認(一部のみ現存)】",
+                "upload_date": "20081122",
+                "description": "https://www.nicovideo.jp/watch/sm5319508\n状態：株式会社バップによる権利者削除\n投稿日時：2008/11/22 14:21\n投稿者：速乾性エノキダケ / (ID:6413895)\n-\n出典：ランキング動画より引用 _ ( DL - 2009/03/16 )\nhttps://www.nicovideo.jp/watch/sm6245166",
+                "original_link": "https://www.nicovideo.jp/watch/sm5319508",
+                "nico_id": "sm5319508",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "速乾性エノキダケ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616903.9656703
+            },
+            {
+                "id": "w9URGbkaYD4",
+                "title": "【デスノMAD】マツダ先進国ニッポンポン  /【2008/11/22】/【現存未確認】",
+                "upload_date": "20081122",
+                "description": "https://www.nicovideo.jp/watch/sm5324772\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/11/22 23:45\n投稿者：red_testament / (ID:5836264)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5324772",
+                "nico_id": "sm5324772",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "red_testament"
+                ],
+                "is_archive": true,
+                "added_at": 1798616953.8570502
+            },
+            {
                 "id": "IB2gpSjgcGQ",
                 "title": "【夜神月】ヤガミでございま～す！【デスノート】/【2008/11/21】",
                 "upload_date": "20081121",
@@ -25442,6 +25810,38 @@
                 ],
                 "is_archive": true,
                 "added_at": 1784275423.1596522
+            },
+            {
+                "id": "sbeHMTlIE9I",
+                "title": "【デスノートMAD】Roots of Kira  /【2008/11/19】/【現存未確認】",
+                "upload_date": "20081119",
+                "description": "https://www.nicovideo.jp/watch/sm5291283\n状態：株式会社バップによる権利者削除\n投稿日時：2008/11/19 15:10\n投稿者：夜長姫 / (ID:4061639)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5291283",
+                "nico_id": "sm5291283",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "夜長姫"
+                ],
+                "is_archive": true,
+                "added_at": 1798616995.9230616
+            },
+            {
+                "id": "7NIu6nUcgWo",
+                "title": "月の神信仰【霊知の太陽信仰×デスノ】/【2008/11/18】/【現存未確認】",
+                "upload_date": "20081118",
+                "description": "https://www.nicovideo.jp/watch/sm5281379\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/11/18 09:10\n投稿者：秘宝伝 / (ID:367768)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5281379",
+                "nico_id": "sm5281379",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "秘宝伝"
+                ],
+                "is_archive": true,
+                "added_at": 1798617001.3817167
             },
             {
                 "id": "yj9aZs8YOPA",
@@ -25668,6 +26068,22 @@
                 "added_at": 1784275382.3067749
             },
             {
+                "id": "KFw0JfQfjkU",
+                "title": "【デスノートＭＡＤ】スカイハイで新世界の神が戯れているようです  /【2008/10/26】/【現存未確認】",
+                "upload_date": "20081026",
+                "description": "https://www.nicovideo.jp/watch/sm5055532\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/10/26 15:52\n投稿者：nameless / (ID:7333546)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5055532",
+                "nico_id": "sm5055532",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "nameless"
+                ],
+                "is_archive": true,
+                "added_at": 1798616930.0534296
+            },
+            {
                 "id": "8BOZcPcQOxE",
                 "title": "【デスノートMAD】笑ってはいけない新世界  /【2008/10/26】",
                 "upload_date": "20081026",
@@ -25682,6 +26098,22 @@
                 ],
                 "is_archive": true,
                 "added_at": 1784275174.2618198
+            },
+            {
+                "id": "5Q5vKhHaRDY",
+                "title": "【デスノＭＡＤ】夜神様に叱られるから  /【2008/10/25】/【現存未確認】",
+                "upload_date": "20081025",
+                "description": "https://www.nicovideo.jp/watch/sm5040534\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/10/25 10:14\n投稿者：MAru / (ID:9328002)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm5040534",
+                "nico_id": "sm5040534",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "MAru"
+                ],
+                "is_archive": true,
+                "added_at": 1798616989.249794
             },
             {
                 "id": "vXNHZI5BBXQ",
@@ -25892,6 +26324,22 @@
                 "added_at": 1784275052.545112
             },
             {
+                "id": "l8RuOJqxKAA",
+                "title": "【グルメレース】ヨツバ本社の思惑「デスノート」/【2008/10/09】/【現存未確認】",
+                "upload_date": "20081009",
+                "description": "https://www.nicovideo.jp/watch/sm4870918\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/10/09 00:16\n投稿者：THEHUNTER34977 / (ID:3387490)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4870918",
+                "nico_id": "sm4870918",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "THEHUNTER34977"
+                ],
+                "is_archive": true,
+                "added_at": 1798616954.8689907
+            },
+            {
                 "id": "derEQwP0Oik",
                 "title": "助けて！マツダァァ！（デスノート×助けて！えーりん！）音声のみ  /【2008/10/07】",
                 "upload_date": "20081007",
@@ -25956,6 +26404,22 @@
                 "added_at": 1784275281.9669168
             },
             {
+                "id": "cmCVH-6Kmbc",
+                "title": "【デスノＭＡＤ】奈落のまつだぁぁぁ【奈落の花】/【2008/10/03】/【現存未確認】",
+                "upload_date": "20081003",
+                "description": "https://www.nicovideo.jp/watch/sm4813168\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/10/03 15:48\n投稿者：Ｍ＠ＬＬ / (ID:6068898)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4813168",
+                "nico_id": "sm4813168",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "Ｍ＠ＬＬ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616950.8372676
+            },
+            {
                 "id": "XaXYd6b3D4w",
                 "title": "【新世界の神が】ニューワールドイズマイン【恐らく歌ってくれた】/【2008/10/01】",
                 "upload_date": "20081001",
@@ -26004,6 +26468,22 @@
                 "added_at": 1784275225.4113925
             },
             {
+                "id": "lBcXI2Xk71I",
+                "title": "【デスノートMAD】松田ぁ！「ばかやろう！」/【2008/09/28】/【現存未確認】",
+                "upload_date": "20080928",
+                "description": "https://www.nicovideo.jp/watch/nm4761419\n状態：株式会社ジャパン・ライツ・クリアランスの会員による権利者削除\n投稿日時：2008/09/28 00:38\n投稿者：中島ｍｇ(旧) / (ID:1923291)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/nm4761419",
+                "nico_id": "nm4761419",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "中島ｍｇ(旧)"
+                ],
+                "is_archive": true,
+                "added_at": 1798616932.6896167
+            },
+            {
                 "id": "r0ryamEe_EA",
                 "title": "【デスノート】キラレツ大百科　ケイカク不足【キテレツ大百科】/【2008/09/28】",
                 "upload_date": "20080928",
@@ -26018,6 +26498,54 @@
                 ],
                 "is_archive": true,
                 "added_at": 1784275443.7329748
+            },
+            {
+                "id": "3zoEX6QsV9k",
+                "title": "【デスノＭＡＤ】キラ死になさいっ  /【2008/09/28】/【現存未確認】",
+                "upload_date": "20080928",
+                "description": "https://www.nicovideo.jp/watch/sm4770261\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/09/28 19:59\n投稿者：MAru / (ID:9328002)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4770261",
+                "nico_id": "sm4770261",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "MAru"
+                ],
+                "is_archive": true,
+                "added_at": 1798616912.9974134
+            },
+            {
+                "id": "h3jkg7g2teA",
+                "title": "【デスノＭＡＤ】キラ⑨destiny  /【2008/09/28】/【現存未確認】",
+                "upload_date": "20080928",
+                "description": "https://www.nicovideo.jp/watch/sm4770418\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/09/28 20:31\n投稿者：MAru / (ID:9328002)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4770418",
+                "nico_id": "sm4770418",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "MAru"
+                ],
+                "is_archive": true,
+                "added_at": 1798616887.2927468
+            },
+            {
+                "id": "xfLE2AxSAmg",
+                "title": "【デスノート】キラレツ大百科　ケイカク不足【キテレツ大百科】/【2008/09/27】/【現存未確認】",
+                "upload_date": "20080927",
+                "description": "https://www.nicovideo.jp/watch/sm4752286\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/09/27 04:34\n投稿者：初代ﾗｽｸ / (ID:4709748)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4752286",
+                "nico_id": "sm4752286",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "初代ﾗｽｸ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616962.1388586
             },
             {
                 "id": "g_DLLTofVsk",
@@ -26100,6 +26628,22 @@
                 "added_at": 1784275332.353487
             },
             {
+                "id": "_E9ZQkJJo50",
+                "title": "【デスノＭＡＤ】キラテイ【修正版】/【2008/09/21】/【現存未確認】",
+                "upload_date": "20080921",
+                "description": "https://www.nicovideo.jp/watch/sm4695962\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/09/21 16:28\n投稿者：Ｍ＠ＬＬ / (ID:6068898)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4695962",
+                "nico_id": "sm4695962",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "Ｍ＠ＬＬ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616958.756761
+            },
+            {
                 "id": "7CcwiXVvyAg",
                 "title": "デスノート系のグルメレース五本立て  /【2008/09/21】",
                 "upload_date": "20080921",
@@ -26146,6 +26690,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "dqlBhdYmJBg",
+                "title": "各国の【夜神月】を検証してみる 二ヶ国  /【2008/09/15】/【現存未確認】",
+                "upload_date": "20080915",
+                "description": "https://www.nicovideo.jp/watch/sm4630877\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/09/15 11:33\n投稿者：ネウロ（子安） / (ID:9123210)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4630877",
+                "nico_id": "sm4630877",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ネウロ（子安）"
+                ],
+                "is_archive": true,
+                "added_at": 1798616998.7674
             },
             {
                 "id": "W_RvjPQw_tk",
@@ -26276,6 +26836,22 @@
                 "yt_id": null
             },
             {
+                "id": "WiMWOJBwMQk",
+                "title": "デスノMAD　粉バナナオーセノトーリニー  /【2008/08/31】/【現存未確認】",
+                "upload_date": "20080831",
+                "description": "https://www.nicovideo.jp/watch/nm4471958\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/31 05:29\n投稿者：??? / (ID:4011996)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/nm4471958",
+                "nico_id": "nm4471958",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "???"
+                ],
+                "is_archive": true,
+                "added_at": 1798617018.8712978
+            },
+            {
                 "id": "VU9ugoQ2vao",
                 "title": "【デス・ノートMAD】 ライト オブ ライツ  /【2008/08/31】",
                 "upload_date": "20080831",
@@ -26340,6 +26916,22 @@
                 "yt_id": null
             },
             {
+                "id": "gLDW9mH1kGo",
+                "title": "デスノートでGONG  /【2008/08/28】/【現存未確認】",
+                "upload_date": "20080828",
+                "description": "https://www.nicovideo.jp/watch/sm4435910\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/28 04:07\n投稿者：喪阿 / (ID:4458780)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4435910",
+                "nico_id": "sm4435910",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "喪阿"
+                ],
+                "is_archive": true,
+                "added_at": 1798616873.8352907
+            },
+            {
                 "id": "xo63Pa-knyE",
                 "title": "キラテイ（デスノート×ウサテイ）/【2008/08/28】",
                 "upload_date": "20080828",
@@ -26388,6 +26980,70 @@
                 "yt_id": null
             },
             {
+                "id": "80Smqx9-dm8",
+                "title": "【MAD】　デスノGONG  /【2008/08/23】/【現存未確認】",
+                "upload_date": "20080823",
+                "description": "https://www.nicovideo.jp/watch/sm4389243\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/23 23:17\n投稿者：（・３・）＜あるえー？ / (ID:8262905)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4389243",
+                "nico_id": "sm4389243",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "（・３・）＜あるえー？"
+                ],
+                "is_archive": true,
+                "added_at": 1798616912.078693
+            },
+            {
+                "id": "DYl-MLS_n0w",
+                "title": "アイマス×デスノートMAD【目が逢う瞬間】/【2008/08/22】/【現存未確認】",
+                "upload_date": "20080822",
+                "description": "https://www.nicovideo.jp/watch/sm4374472\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/22 17:35\n投稿者：芝EX / (ID:7820177)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4374472",
+                "nico_id": "sm4374472",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "芝EX"
+                ],
+                "is_archive": true,
+                "added_at": 1798616932.593438
+            },
+            {
+                "id": "ee3a9-cURpg",
+                "title": "「デスノＭＡＤ」恋のマイヤヒをデスノートの人に歌わせてみた  /【2008/08/19】/【現存未確認】",
+                "upload_date": "20080819",
+                "description": "https://www.nicovideo.jp/watch/sm4339979\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/19 12:42\n投稿者：キャリア組 / (ID:7556268)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4339979",
+                "nico_id": "sm4339979",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "キャリア組"
+                ],
+                "is_archive": true,
+                "added_at": 1798616926.0719805
+            },
+            {
+                "id": "KEIzo5BRFhg",
+                "title": "夜神月でアッーウッウッイネイネ＋月のヤガミィスーパーデラックス  /【2008/08/17】/【現存未確認】",
+                "upload_date": "20080817",
+                "description": "https://www.nicovideo.jp/watch/sm4317428\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/17 11:35\n投稿者：DB / (ID:5930956)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4317428",
+                "nico_id": "sm4317428",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "DB"
+                ],
+                "is_archive": true,
+                "added_at": 1798617017.4628868
+            },
+            {
                 "id": "makTUop9veE",
                 "title": "月（ライト)くんとアッーウッウッイネイネ  /【2008/08/17】",
                 "upload_date": "20080817",
@@ -26434,6 +27090,38 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "vg88FgGR83Y",
+                "title": "【デスノートMAD】ブリキノート【ライブアライブ×デスノ】/【2008/08/11】/【現存未確認】",
+                "upload_date": "20080811",
+                "description": "https://www.nicovideo.jp/watch/sm4251373\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/11 03:07\n投稿者：森近こーりん / (ID:459100)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4251373",
+                "nico_id": "sm4251373",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "森近こーりん"
+                ],
+                "is_archive": true,
+                "added_at": 1798617002.4276934
+            },
+            {
+                "id": "YlaO99ecAE4",
+                "title": "デスノＭＡＤ　クレヨンしんちゃんopを夜神君達に歌わせてみた  /【2008/08/10】/【現存未確認】",
+                "upload_date": "20080810",
+                "description": "https://www.nicovideo.jp/watch/sm4241982\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/08/10 11:50\n投稿者：キャリア組 / (ID:7556268)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4241982",
+                "nico_id": "sm4241982",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "キャリア組"
+                ],
+                "is_archive": true,
+                "added_at": 1798616960.5129147
             },
             {
                 "id": "sQW5kbrTePs",
@@ -26498,6 +27186,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "V6y1y08iQZ4",
+                "title": "【デスノート】スーパーキラデラックス？【スカイハイ】/【2008/07/30】/【現存未確認】",
+                "upload_date": "20080730",
+                "description": "https://www.nicovideo.jp/watch/sm4127594\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/07/30 16:09\n投稿者：芝EX / (ID:6191248)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4127594",
+                "nico_id": "sm4127594",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "芝EX"
+                ],
+                "is_archive": true,
+                "added_at": 1798616918.9896998
             },
             {
                 "id": "QgNEJSUugug",
@@ -26580,6 +27284,22 @@
                 "yt_id": null
             },
             {
+                "id": "RmramPwK23M",
+                "title": "デスノートＭＡＤ　つるぺったんつるぺた夜神　殺人鬼って言うなー  /【2008/07/25】/【現存未確認】",
+                "upload_date": "20080725",
+                "description": "https://www.nicovideo.jp/watch/sm4074237\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/07/25 18:47\n投稿者：キャリア組 / (ID:7556268)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4074237",
+                "nico_id": "sm4074237",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "キャリア組"
+                ],
+                "is_archive": true,
+                "added_at": 1798616941.1785314
+            },
+            {
                 "id": "vhwtGc0k0Nw",
                 "title": "夜神月でアッーウッウッイネイネ  /【2008/07/25】",
                 "upload_date": "20080725",
@@ -26594,6 +27314,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "78fPMwJ17Cc",
+                "title": "デスノでイネイネ【動画無し】/【2008/07/23】/【現存未確認】",
+                "upload_date": "20080723",
+                "description": "https://www.nicovideo.jp/watch/sm4054537\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/07/23 20:06\n投稿者：馬小 / (ID:6231624)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4054537",
+                "nico_id": "sm4054537",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "馬小"
+                ],
+                "is_archive": true,
+                "added_at": 1798616883.1723416
             },
             {
                 "id": "33s2izckxQc",
@@ -26626,6 +27362,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "_OpC-cohKQM",
+                "title": "「デスノートＭＡＤ」つるぺったんをデスノートの皆さんに歌わせてみた  /【2008/07/21】/【現存未確認】",
+                "upload_date": "20080721",
+                "description": "https://www.nicovideo.jp/watch/sm4028032\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/07/21 04:27\n投稿者：キャリア組 / (ID:7556268)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm4028032",
+                "nico_id": "sm4028032",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "キャリア組"
+                ],
+                "is_archive": true,
+                "added_at": 1798616989.3464024
             },
             {
                 "id": "963LQshdCyU",
@@ -26836,6 +27588,22 @@
                 "yt_id": null
             },
             {
+                "id": "wcFAmMauS3Y",
+                "title": "松田と月のグルメレース（デスノＭＡＤ）/【2008/07/10】/【現存未確認】",
+                "upload_date": "20080710",
+                "description": "https://www.nicovideo.jp/watch/sm3914053\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/07/10 03:45\n投稿者：キャリア組 / (ID:7556268)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3914053",
+                "nico_id": "sm3914053",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "キャリア組"
+                ],
+                "is_archive": true,
+                "added_at": 1798616908.3335314
+            },
+            {
                 "id": "2osjQiEXmf4",
                 "title": "デスノートＭＡＤ　世にもライトな物語  /【2008/07/07】/【現存未確認(一部のみ現存)】",
                 "upload_date": "20080707",
@@ -27012,6 +27780,22 @@
                 "yt_id": null
             },
             {
+                "id": "J5jj8AxOWZ4",
+                "title": "【デスノート】プーさん蹴られてすぐ松田あああぁぁ!!～狂気の夜神月  /【2008/06/16】/【現存未確認】",
+                "upload_date": "20080616",
+                "description": "https://www.nicovideo.jp/watch/sm3673193\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/16 06:26\n投稿者：やみなだ / (ID:1475238)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3673193",
+                "nico_id": "sm3673193",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "やみなだ"
+                ],
+                "is_archive": true,
+                "added_at": 1798617031.1880605
+            },
+            {
                 "id": "lKowU-waAT0",
                 "title": "【歌ってみた】デスノートの夜神月がサザ○さんEDを熱唱／Ver.ハナゴエ  /【2008/06/15】",
                 "upload_date": "20080615",
@@ -27044,6 +27828,54 @@
                 "yt_id": "X212Cd-X3OA"
             },
             {
+                "id": "clt0FDxfqCc",
+                "title": "【MAD】新世界の神になさいっ！【東方新世界】(動画なしver）/【2008/06/06】/【現存未確認】",
+                "upload_date": "20080606",
+                "description": "https://www.nicovideo.jp/watch/sm3571113\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/06 17:39\n投稿者：realized / (ID:7375378)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3571113",
+                "nico_id": "sm3571113",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "realized"
+                ],
+                "is_archive": true,
+                "added_at": 1798616885.3955877
+            },
+            {
+                "id": "V9ubpM5t5Vk",
+                "title": "【デスノMAD】デスモンアドベンチャー「Bakaga-fly」/【2008/06/06】/【現存未確認】",
+                "upload_date": "20080606",
+                "description": "https://www.nicovideo.jp/watch/sm3571883\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/06 18:27\n投稿者：realized / (ID:7006658)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3571883",
+                "nico_id": "sm3571883",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "realized"
+                ],
+                "is_archive": true,
+                "added_at": 1798616919.053354
+            },
+            {
+                "id": "kgIRrXIuGgU",
+                "title": "新世界の神しになさいっ！【東方新世界】※著作権配慮版  /【2008/06/05】/【現存未確認】",
+                "upload_date": "20080605",
+                "description": "https://www.nicovideo.jp/watch/sm3560745\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/05 18:57\n投稿者：realized / (ID:7006369)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3560745",
+                "nico_id": "sm3560745",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "realized"
+                ],
+                "is_archive": true,
+                "added_at": 1798616999.958144
+            },
+            {
                 "id": "xSDKobKPJ-8",
                 "title": "魅上ポンポコリン  /【2008/06/02】",
                 "upload_date": "20080602",
@@ -27058,6 +27890,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "cftNbpdLf5c",
+                "title": "魅上ポンポコリン  /【2008/06/01】/【現存未確認】",
+                "upload_date": "20080601",
+                "description": "https://www.nicovideo.jp/watch/sm3517729\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/01 16:40\n投稿者：シマイチ / (ID:2581321)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3517729",
+                "nico_id": "sm3517729",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "シマイチ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616933.955963
             },
             {
                 "id": "gqB505fjKjE",
@@ -27076,20 +27924,52 @@
                 "yt_id": "gBfwCNqtzg8"
             },
             {
-                "id": "uZv0QD1yc74",
+                "id": "OvCPbjeu__I",
+                "title": "魅○ポンポコリン(著作権配慮版）/【2008/06/01】/【現存未確認】",
+                "upload_date": "20080601",
+                "description": "https://www.nicovideo.jp/watch/sm3521119\n状態：権利者の申し立てによる削除\n投稿日時：2008/06/01 21:16\n投稿者：シマイチ / (ID:5209051)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3521119",
+                "nico_id": "sm3521119",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "シマイチ"
+                ],
+                "is_archive": true,
+                "added_at": 1798617005.5832274
+            },
+            {
+                "id": "g0M5BB-bPjc",
                 "title": "【デスノートMAD】新世界の神にしなさいっ！【月死になさいっ！】/【2008/05/29】",
                 "upload_date": "20080529",
-                "description": "https://www.nicovideo.jp/watch/sm3477913\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/29 06:57\n投稿者：realized / (ID:7006369)\n-\n出典：転載動画より保存 _ ( DL - 2026/03/10 )\nhttps://www.youtube.com/watch?v=qreEmUC7RuU&t=15s",
+                "description": "https://www.nicovideo.jp/watch/sm3477913\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/29 06:57\n投稿者：realized / (ID:7006369)\n-",
                 "original_link": "https://www.nicovideo.jp/watch/sm3477913",
                 "nico_id": "sm3477913",
                 "creator": [
                     "realized"
                 ],
                 "is_archive": true,
-                "added_at": 1777614348.5385587,
+                "added_at": 1798616905.9062886,
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "eWJvvxCz6o4",
+                "title": "【デスノート】B4U　松田馬鹿野郎remix  /【2008/05/26】/【現存未確認】",
+                "upload_date": "20080526",
+                "description": "https://www.nicovideo.jp/watch/sm3445037\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/05/26 00:46\n投稿者：ねるこ / (ID:1674534)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3445037",
+                "nico_id": "sm3445037",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ねるこ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616977.7629528
             },
             {
                 "id": "DSvpPTOBH3s",
@@ -27106,6 +27986,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "yESFKzG4kX0",
+                "title": "【MAD】夜神月 de きしめん比較【デスノート】/【2008/05/25】/【現存未確認】",
+                "upload_date": "20080525",
+                "description": "https://www.nicovideo.jp/watch/sm3428197\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/25 08:00\n投稿者：skt / (ID:371606)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3428197",
+                "nico_id": "sm3428197",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "skt"
+                ],
+                "is_archive": true,
+                "added_at": 1798616989.1050606
             },
             {
                 "id": "fo3LjJgDpXU",
@@ -27154,6 +28050,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "hmHwR8nd8Xc",
+                "title": "【デスノート】キラメキラ王国【キラメキラリ】/【2008/05/22】/【現存未確認】",
+                "upload_date": "20080522",
+                "description": "https://www.nicovideo.jp/watch/sm3393142\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/22 05:35\n投稿者：ポルポル / (ID:3927806)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3393142",
+                "nico_id": "sm3393142",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ポルポル"
+                ],
+                "is_archive": true,
+                "added_at": 1798616881.1778517
             },
             {
                 "id": "qJi3yH3dE_I",
@@ -27236,6 +28148,22 @@
                 "yt_id": null
             },
             {
+                "id": "5PKdFklfMsQ",
+                "title": "キラ⑨destiny  /【2008/05/06】/【現存未確認】",
+                "upload_date": "20080506",
+                "description": "https://www.nicovideo.jp/watch/sm3220647\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/06 21:12\n投稿者：SHiNANa* / (ID:4121861)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3220647",
+                "nico_id": "sm3220647",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "SHiNANa*"
+                ],
+                "is_archive": true,
+                "added_at": 1798616963.5710192
+            },
+            {
                 "id": "pA8684OcovQ",
                 "title": "きら☆すたOP-書いてけ！デスノート-【ボーカライトinらき☆すた】/【2008/05/05】",
                 "upload_date": "20080505",
@@ -27250,6 +28178,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "GBViezDjCNk",
+                "title": "デスノートワールド【駅のホームでスッポンポン♪】/【2008/05/04】/【現存未確認】",
+                "upload_date": "20080504",
+                "description": "https://www.nicovideo.jp/watch/sm3187496\n状態：権利者の申し立てによる削除\n投稿日時：2008/05/04 04:51\n投稿者：ドラグノフ / (ID:4463680)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3187496",
+                "nico_id": "sm3187496",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ドラグノフ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616979.333014
             },
             {
                 "id": "BuPPFbaltPE",
@@ -27298,6 +28242,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "Q8ic4w5tpnY",
+                "title": "新世界の神VS架空請求（デスノートMAD）/【2008/04/28】/【現存未確認】",
+                "upload_date": "20080428",
+                "description": "https://www.nicovideo.jp/watch/sm3123163\n状態：投稿者による自主削除、または非公開\n投稿日時：2008/04/28 00:37\n投稿者：シマイチ / (ID:2581321)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm3123163",
+                "nico_id": "sm3123163",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "シマイチ"
+                ],
+                "is_archive": true,
+                "added_at": 1798616905.3438077
             },
             {
                 "id": "BgnwIpkZOZs",
@@ -27684,6 +28644,54 @@
                 "yt_id": null
             },
             {
+                "id": "CIN86RIflkI",
+                "title": "デスノートで思い出はおっくせんまん  /【2008/02/17】/【現存未確認】",
+                "upload_date": "20080217",
+                "description": "https://www.nicovideo.jp/watch/sm2353546\n状態：権利者の申し立てによる削除\n投稿日時：2008/02/17 12:07\n投稿者：喪阿 / (ID:4458780)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm2353546",
+                "nico_id": "sm2353546",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "喪阿"
+                ],
+                "is_archive": true,
+                "added_at": 1798617013.674548
+            },
+            {
+                "id": "thGKBvm2JMc",
+                "title": "デスノートでエアーマンが倒せない  /【2008/02/16】/【現存未確認】",
+                "upload_date": "20080216",
+                "description": "https://www.nicovideo.jp/watch/sm2337861\n状態：権利者の申し立てによる削除\n投稿日時：2008/02/16 00:13\n投稿者：喪阿 / (ID:4458780)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm2337861",
+                "nico_id": "sm2337861",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "喪阿"
+                ],
+                "is_archive": true,
+                "added_at": 1798616968.0108125
+            },
+            {
+                "id": "hJjNdiahJks",
+                "title": "GM松田【デスノート】/【2008/02/09】/【現存未確認】",
+                "upload_date": "20080209",
+                "description": "https://www.nicovideo.jp/watch/sm2276387\n状態：権利者の申し立てによる削除\n投稿日時：2008/02/09 22:44\n投稿者：niconiconico / (ID:45086)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm2276387",
+                "nico_id": "sm2276387",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "niconiconico"
+                ],
+                "is_archive": true,
+                "added_at": 1798616983.0782702
+            },
+            {
                 "id": "8jARPGnqSU4",
                 "title": "夜神月のグルメレース【デスノート＋グルメレース】/【2008/02/04】",
                 "upload_date": "20080204",
@@ -27698,6 +28706,22 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "7iVKbj9ttV8",
+                "title": "【MAD】　デスノGONG  /【2008/02/02】/【現存未確認】",
+                "upload_date": "20080202",
+                "description": "https://www.nicovideo.jp/watch/sm2199335\n状態：権利者の申し立てによる削除\n投稿日時：2008/02/02 01:01\n投稿者：kenmo / (ID:1401470)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm2199335",
+                "nico_id": "sm2199335",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "kenmo"
+                ],
+                "is_archive": true,
+                "added_at": 1798616880.6967185
             },
             {
                 "id": "rMMGqcuZNBY",
@@ -28011,6 +29035,38 @@
                 "yt_id": null
             },
             {
+                "id": "YCh5HH5_IyM",
+                "title": "【MAD】　おジャ魔女ですの　【デスノート】/【2007/09/26】/【現存未確認】",
+                "upload_date": "20070926",
+                "description": "https://www.nicovideo.jp/watch/sm1146776\n状態：権利者の申し立てによる削除\n投稿日時：2007/09/26 17:22\n投稿者：ROM / (ID:421568)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm1146776",
+                "nico_id": "sm1146776",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ROM"
+                ],
+                "is_archive": true,
+                "added_at": 1798616986.1160195
+            },
+            {
+                "id": "obqfEUSdERc",
+                "title": "デスノートでドラえもんのうた  /【2007/09/23】/【現存未確認】",
+                "upload_date": "20070923",
+                "description": "https://www.nicovideo.jp/watch/sm1122707\n状態：権利者の申し立てによる削除\n投稿日時：2007/09/23 15:22\n投稿者：S=スススス / (ID:1608065)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm1122707",
+                "nico_id": "sm1122707",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "S=スススス"
+                ],
+                "is_archive": true,
+                "added_at": 1798616940.0380845
+            },
+            {
                 "id": "xm6BlqcDM4A",
                 "title": "魅上 照は大変な犯罪者を削除していきました  /【2007/09/16】",
                 "upload_date": "20070916",
@@ -28025,6 +29081,70 @@
                 "is_nico_viewable": true,
                 "is_yt_viewable": true,
                 "yt_id": null
+            },
+            {
+                "id": "thhK8wFPc6Y",
+                "title": "デスノMAD　めざせポケモンマスター  /【2007/08/26】/【現存未確認】",
+                "upload_date": "20070826",
+                "description": "https://www.nicovideo.jp/watch/sm925194\n状態：権利者の申し立てによる削除\n投稿日時：2007/08/26 23:58\n投稿者：niconico / (ID:52070)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm925194",
+                "nico_id": "sm925194",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "niconico"
+                ],
+                "is_archive": true,
+                "added_at": 1798616937.6293147
+            },
+            {
+                "id": "2uufswNSqdQ",
+                "title": "【ＭＡＤ】おジャ魔女ですの【デスノート】/【2007/08/17】/【現存未確認】",
+                "upload_date": "20070817",
+                "description": "https://www.nicovideo.jp/watch/sm858892\n状態：投稿者による自主削除、または非公開\n投稿日時：2007/08/17 11:24\n投稿者：ROM / (ID:421568)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm858892",
+                "nico_id": "sm858892",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ROM"
+                ],
+                "is_archive": true,
+                "added_at": 1798616891.6476758
+            },
+            {
+                "id": "OWdeVsu324s",
+                "title": "夜神月は大変な運転をしていきました(修正バージョン)  /【2007/07/31】/【現存未確認】",
+                "upload_date": "20070731",
+                "description": "https://www.nicovideo.jp/watch/sm736899\n状態：投稿者による自主削除、または非公開\n投稿日時：2007/07/31 15:33\n投稿者：のび / (ID:956429)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm736899",
+                "nico_id": "sm736899",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "のび"
+                ],
+                "is_archive": true,
+                "added_at": 1798616869.7683597
+            },
+            {
+                "id": "EXVVb2L0tvI",
+                "title": "夜神月は大変な運転をしていきました  /【2007/07/30】/【現存未確認】",
+                "upload_date": "20070730",
+                "description": "https://www.nicovideo.jp/watch/sm729014\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/30 11:56\n投稿者：のび / (ID:956429)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm729014",
+                "nico_id": "sm729014",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "のび"
+                ],
+                "is_archive": true,
+                "added_at": 1798617028.8710055
             },
             {
                 "id": "eAqrgJUCQME",
@@ -28043,6 +29163,86 @@
                 "yt_id": null
             },
             {
+                "id": "J4Em-0Gzdf8",
+                "title": "デスノート　新世界の神の試練  /【2007/07/12】/【現存未確認】",
+                "upload_date": "20070712",
+                "description": "https://www.nicovideo.jp/watch/sm604160\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/12 22:33\n投稿者：ぐれいと@ / (ID:478617)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm604160",
+                "nico_id": "sm604160",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ぐれいと@"
+                ],
+                "is_archive": true,
+                "added_at": 1798616961.724701
+            },
+            {
+                "id": "8yUfCdp7P60",
+                "title": "デスノート　本当の神  /【2007/07/11】/【現存未確認】",
+                "upload_date": "20070711",
+                "description": "https://www.nicovideo.jp/watch/sm593024\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/11 00:02\n投稿者：ぐれいと@ / (ID:478617)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm593024",
+                "nico_id": "sm593024",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ぐれいと@"
+                ],
+                "is_archive": true,
+                "added_at": 1798617009.2154844
+            },
+            {
+                "id": "Z9PyLMyfnAU",
+                "title": "錯乱ぼキッス ～偽物だも～ん～　【デスノートMAD】/【2007/07/09】/【現存未確認】",
+                "upload_date": "20070709",
+                "description": "https://www.nicovideo.jp/watch/sm582635\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/09 00:46\n投稿者：ひなたみず / (ID:131707)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm582635",
+                "nico_id": "sm582635",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "ひなたみず"
+                ],
+                "is_archive": true,
+                "added_at": 1798616956.95983
+            },
+            {
+                "id": "BeK2MrJevfc",
+                "title": "【MAD】デスノート-巫女みこナースver-  /【2007/07/07】/【現存未確認】",
+                "upload_date": "20070707",
+                "description": "https://www.nicovideo.jp/watch/sm573282\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/07 18:24\n投稿者：??? / (ID:80775)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm573282",
+                "nico_id": "sm573282",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "???"
+                ],
+                "is_archive": true,
+                "added_at": 1798616873.047558
+            },
+            {
+                "id": "Oy6EnMDN2ls",
+                "title": "患部も止まってすぐ死亡　狂気のデスノート  /【2007/07/01】/【現存未確認】",
+                "upload_date": "20070701",
+                "description": "https://www.nicovideo.jp/watch/sm539040\n状態：権利者の申し立てによる削除\n投稿日時：2007/07/01 00:45\n投稿者：SEGU / (ID:222187)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm539040",
+                "nico_id": "sm539040",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "SEGU"
+                ],
+                "is_archive": true,
+                "added_at": 1798616922.7314675
+            },
+            {
                 "id": "hygRjS4Kmro",
                 "title": "夜神月は大変なノートをすりかえられました  /【2007/06/28】",
                 "upload_date": "20070628",
@@ -28057,44 +29257,44 @@
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
+            },
+            {
+                "id": "dVj_EzUpXyA",
+                "title": "デスノ　リュークは大変なものを落としていきました（途中）/【2007/06/12】/【現存未確認】",
+                "upload_date": "20070612",
+                "description": "https://www.nicovideo.jp/watch/sm440626\n状態：権利者の申し立てによる削除\n投稿日時：2007/06/12 05:12\n投稿者：wacwac / (ID:562139)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm440626",
+                "nico_id": "sm440626",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "wacwac"
+                ],
+                "is_archive": true,
+                "added_at": 1798617007.3039565
+            },
+            {
+                "id": "27B_Qa5hK8M",
+                "title": "デスノートに大変なものを書いてしまいました  /【2007/03/31】/【現存未確認】",
+                "upload_date": "20070331",
+                "description": "https://www.nicovideo.jp/watch/sm88942\n状態：権利者の申し立てによる削除\n投稿日時：2007/03/31 01:51\n投稿者：´ΦωΦ) / (ID:13981)\n-",
+                "original_link": "https://www.nicovideo.jp/watch/sm88942",
+                "nico_id": "sm88942",
+                "yt_id": null,
+                "is_nico_viewable": false,
+                "is_yt_viewable": false,
+                "creator": [
+                    "´ΦωΦ)"
+                ],
+                "is_archive": true,
+                "added_at": 1798616922.6779373
             }
         ]
     },
     {
         "playlist_title": "跡地(元URL) _不明",
         "videos": [
-            {
-                "id": "sMace95JS88",
-                "title": "【逆再生デスノMAD】FF6「決戦のふざけるな」【動画版】/【2008/??/??】",
-                "upload_date": "20260327",
-                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2008/08/19 11:28",
-                "original_link": "https://www.nicovideo.jp/watch/sm",
-                "nico_id": null,
-                "creator": [
-                    "Unknown"
-                ],
-                "is_archive": true,
-                "added_at": 1777595771.3483567,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
-            {
-                "id": "CTcmHdbrjew",
-                "title": "【新世界の神が】ニューワールドイズマイン【恐らく歌ってくれた】　(静止画)  /【2008/??/??】",
-                "upload_date": "20260327",
-                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2008/10/13 14:30",
-                "original_link": "https://www.nicovideo.jp/watch/sm",
-                "nico_id": null,
-                "creator": [
-                    "Unknown"
-                ],
-                "is_archive": true,
-                "added_at": 1777614115.8430643,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
             {
                 "id": "zPQ_HYySOe4",
                 "title": "【バナナロイド】コナバナバナナ【静止画】/【200?/??/??】",
@@ -28107,54 +29307,6 @@
                 ],
                 "is_archive": true,
                 "added_at": 1777614291.353552,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
-            {
-                "id": "XEusytpqIoU",
-                "title": "???  /【200?/??/??】",
-                "upload_date": "20260327",
-                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：不明\n原曲：ワールドイズマイン\n-\n出典：転載動画より保存 _ ( DL - 2026/03/26 )\nhttps://www.youtube.com/watch?v=kKEqaQe94ys",
-                "original_link": "https://www.nicovideo.jp/watch/sm",
-                "nico_id": null,
-                "creator": [
-                    "Unknown"
-                ],
-                "is_archive": true,
-                "added_at": 1777610519.437761,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
-            {
-                "id": "ZOF5Y_FktV0",
-                "title": "【作業用YGM】デスノート音系MAD集  /【20??/??/??】",
-                "upload_date": "20260327",
-                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2010/01/26 10:46",
-                "original_link": "https://www.nicovideo.jp/watch/sm",
-                "nico_id": null,
-                "creator": [
-                    "Unknown"
-                ],
-                "is_archive": true,
-                "added_at": 1777610474.4932575,
-                "is_nico_viewable": false,
-                "is_yt_viewable": false,
-                "yt_id": null
-            },
-            {
-                "id": "s3dwQ88XnDo",
-                "title": "ヤガミストーリー「不死身のドガボン戦」【ですのＭＡＤ】/【20??/??/??】",
-                "upload_date": "20260327",
-                "description": "https://www.nicovideo.jp/watch/sm\n状態：跡地(元URL) の不明\nタイトル名：概ね一致\n-\n出典：ニコニコ動画より保存\nダウンロード日時：2010/01/25 11:33",
-                "original_link": "https://www.nicovideo.jp/watch/sm",
-                "nico_id": null,
-                "creator": [
-                    "Unknown"
-                ],
-                "is_archive": true,
-                "added_at": 1777279666.8854132,
                 "is_nico_viewable": false,
                 "is_yt_viewable": false,
                 "yt_id": null
